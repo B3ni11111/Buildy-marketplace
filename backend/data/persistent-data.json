@@ -1,0 +1,304 @@
+{
+  "categories": [
+    {
+      "id": "plumbing",
+      "name": "Plumbing",
+      "icon": "pipe"
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical",
+      "icon": "lightning"
+    },
+    {
+      "id": "carpentry",
+      "name": "Carpentry",
+      "icon": "hammer"
+    },
+    {
+      "id": "painting",
+      "name": "Painting",
+      "icon": "palette"
+    },
+    {
+      "id": "cleaning",
+      "name": "Cleaning",
+      "icon": "broom"
+    },
+    {
+      "id": "hvac",
+      "name": "HVAC",
+      "icon": "snowflake"
+    }
+  ],
+  "professionals": [
+    {
+      "id": "1",
+      "businessName": "Pro Plumbing Solutions",
+      "description": "Expert plumbing services with 15 years of experience. Fast, reliable, and affordable.",
+      "profileImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop",
+      "coverImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&h=300&fit=crop",
+      "rating": 4.8,
+      "completedJobs": 342,
+      "verified": true,
+      "categories": ["plumbing"],
+      "serviceAreas": ["Tel Aviv", "Ramat Gan", "Givatayim"],
+      "workingHours": {"start": "08:00", "end": "18:00"},
+      "hourlyRate": 150,
+      "responseTime": "Within 2 hours"
+    },
+    {
+      "id": "2",
+      "businessName": "Electric Masters",
+      "description": "Professional electrical services. Licensed and insured. Same-day service available.",
+      "profileImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop",
+      "coverImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&h=300&fit=crop",
+      "rating": 4.9,
+      "completedJobs": 425,
+      "verified": true,
+      "categories": ["electrical"],
+      "serviceAreas": ["Tel Aviv", "Petach Tikva", "Holon"],
+      "workingHours": {"start": "07:00", "end": "19:00"},
+      "hourlyRate": 180,
+      "responseTime": "Within 1 hour"
+    },
+    {
+      "id": "3",
+      "businessName": "Artistic Carpentry",
+      "description": "Custom woodworking and carpentry. Specializing in furniture and renovations.",
+      "profileImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop",
+      "coverImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&h=300&fit=crop",
+      "rating": 4.7,
+      "completedJobs": 289,
+      "verified": true,
+      "categories": ["carpentry"],
+      "serviceAreas": ["Tel Aviv", "Ramat Gan", "Bat Yam"],
+      "workingHours": {"start": "09:00", "end": "17:00"},
+      "hourlyRate": 160,
+      "responseTime": "Within 4 hours"
+    },
+    {
+      "id": "4",
+      "businessName": "Color & Design Painting",
+      "description": "Interior and exterior painting. Premium quality finishes.",
+      "profileImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop",
+      "coverImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&h=300&fit=crop",
+      "rating": 4.6,
+      "completedJobs": 198,
+      "verified": true,
+      "categories": ["painting"],
+      "serviceAreas": ["Tel Aviv", "Givatayim", "Ramat Hasharon"],
+      "workingHours": {"start": "08:00", "end": "18:00"},
+      "hourlyRate": 120,
+      "responseTime": "Within 3 hours"
+    },
+    {
+      "id": "5",
+      "businessName": "Sparkling Clean Services",
+      "description": "Deep cleaning, regular maintenance, and special services. Eco-friendly products.",
+      "profileImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop",
+      "coverImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&h=300&fit=crop",
+      "rating": 4.9,
+      "completedJobs": 567,
+      "verified": true,
+      "categories": ["cleaning"],
+      "serviceAreas": ["Tel Aviv", "Ramat Gan", "Herzliya"],
+      "workingHours": {"start": "07:00", "end": "18:00"},
+      "hourlyRate": 100,
+      "responseTime": "Within 1 hour"
+    },
+    {
+      "id": "6",
+      "businessName": "Climate Control HVAC",
+      "description": "Installation, repair, and maintenance of HVAC systems. 24/7 emergency service.",
+      "profileImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop",
+      "coverImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&h=300&fit=crop",
+      "rating": 4.8,
+      "completedJobs": 215,
+      "verified": true,
+      "categories": ["hvac"],
+      "serviceAreas": ["Tel Aviv", "Petach Tikva", "Ramla"],
+      "workingHours": {"start": "07:00", "end": "21:00"},
+      "hourlyRate": 200,
+      "responseTime": "Within 30 minutes"
+    }
+  ],
+  "serviceRequests": [
+    {
+      "id": "req-1",
+      "customerId": "user-customer-1",
+      "customerName": "John Customer",
+      "category": "plumbing",
+      "description": "Leaky kitchen faucet needs repair",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "preferredDate": "2026-08-25",
+      "preferredTime": "14:00",
+      "urgency": "Medium",
+      "budgetMin": 200,
+      "budgetMax": 500,
+      "isPublic": true,
+      "isPersonal": false,
+      "status": "open",
+      "createdAt": "2026-08-21T10:00:00Z"
+    },
+    {
+      "id": "req-2",
+      "customerId": "user-customer-1",
+      "customerName": "John Customer",
+      "category": "electrical",
+      "description": "Install new light fixtures in living room",
+      "location": "Ramat Gan",
+      "city": "Ramat Gan",
+      "preferredDate": "2026-08-26",
+      "preferredTime": "16:00",
+      "urgency": "Low",
+      "budgetMin": 800,
+      "budgetMax": 1500,
+      "isPublic": true,
+      "isPersonal": false,
+      "status": "open",
+      "createdAt": "2026-08-21T11:00:00Z"
+    },
+    {
+      "id": "req-3",
+      "customerId": "user-customer-1",
+      "customerName": "John Customer",
+      "category": "cleaning",
+      "description": "Deep cleaning for apartment",
+      "location": "Tel Aviv",
+      "city": "Tel Aviv",
+      "preferredDate": "2026-08-22",
+      "preferredTime": "10:00",
+      "urgency": "High",
+      "budgetMin": 300,
+      "budgetMax": 600,
+      "isPublic": false,
+      "isPersonal": true,
+      "status": "open",
+      "createdAt": "2026-08-21T09:30:00Z"
+    },
+    {
+      "id": "req-4",
+      "customerId": "user-customer-1",
+      "customerName": "John Customer",
+      "category": "carpentry",
+      "description": "Build custom bookshelves",
+      "location": "Givatayim",
+      "city": "Givatayim",
+      "preferredDate": "2026-09-01",
+      "preferredTime": "09:00",
+      "urgency": "Low",
+      "budgetMin": 1000,
+      "budgetMax": 2500,
+      "isPublic": true,
+      "isPersonal": false,
+      "status": "open",
+      "createdAt": "2026-08-21T12:00:00Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "conv-1",
+      "customerId": "user-customer-1",
+      "customerName": "John Customer",
+      "professionalId": "2",
+      "professionalName": "Electric Masters",
+      "requestId": "req-2",
+      "requestTitle": "Install new light fixtures in living room",
+      "status": "active",
+      "messages": [
+        {
+          "id": "m-1",
+          "senderId": "user-customer-1",
+          "senderName": "John Customer",
+          "senderType": "customer",
+          "text": "Hi! I need to install new light fixtures in my living room. Can you help with this project?",
+          "timestamp": "2026-08-21T11:05:00Z"
+        },
+        {
+          "id": "m-2",
+          "senderId": "2",
+          "senderName": "Electric Masters",
+          "senderType": "professional",
+          "text": "Absolutely! I'd be happy to help. I have experience with lighting installations. Can you tell me more about the fixtures you want to install?",
+          "timestamp": "2026-08-21T11:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": "conv-2",
+      "customerId": "user-customer-1",
+      "customerName": "John Customer",
+      "professionalId": "5",
+      "professionalName": "Sparkling Clean Services",
+      "requestId": "req-3",
+      "requestTitle": "Deep cleaning for apartment",
+      "status": "active",
+      "messages": [
+        {
+          "id": "m-3",
+          "senderId": "user-customer-1",
+          "senderName": "John Customer",
+          "senderType": "customer",
+          "text": "Hi! I need a deep cleaning service for my apartment. Can you help?",
+          "timestamp": "2026-08-21T09:35:00Z"
+        },
+        {
+          "id": "m-4",
+          "senderId": "5",
+          "senderName": "Sparkling Clean Services",
+          "senderType": "professional",
+          "text": "Sure! We offer comprehensive deep cleaning services. When would you like us to come?",
+          "timestamp": "2026-08-21T10:00:00Z"
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "1": [
+      {
+        "id": "review-1",
+        "rating": 5,
+        "comment": "Excellent work! Fixed the plumbing issue quickly and professionally.",
+        "createdAt": "2026-08-15T10:00:00Z"
+      }
+    ],
+    "2": [
+      {
+        "id": "review-2",
+        "rating": 5,
+        "comment": "Great electrician! Very knowledgeable and quick. Highly recommended.",
+        "createdAt": "2026-08-14T15:30:00Z"
+      }
+    ],
+    "5": [
+      {
+        "id": "review-3",
+        "rating": 5,
+        "comment": "Amazing cleaning service! Left my apartment spotless. Will use again.",
+        "createdAt": "2026-08-10T12:00:00Z"
+      }
+    ]
+  },
+  "users": {
+    "customer": {
+      "id": "user-customer-1",
+      "name": "John Customer",
+      "email": "customer@example.com",
+      "role": "customer"
+    },
+    "professional": {
+      "id": "2",
+      "name": "Electric Masters",
+      "email": "professional@example.com",
+      "role": "professional"
+    },
+    "admin": {
+      "id": "user-admin-1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "role": "admin"
+    }
+  }
+}
