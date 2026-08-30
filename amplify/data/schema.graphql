@@ -1,0 +1,36 @@
+# Define your data models here
+# For marketplace, you might want models like:
+# - Product
+# - User
+# - Order
+# - Review
+
+type Product @model @auth(rules: [{ allow: public, operations: [read, list] }, { allow: owner, operations: [create, update, delete] }]) {
+  id: ID!
+  name: String!
+  description: String
+  price: Float!
+  sellerId: ID!
+  seller: User! @belongsTo(references: ["sellerId"])
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+}
+
+type User @model @auth(rules: [{ allow: owner }, { allow: public, operations: [read, list] }]) {
+  id: ID!
+  email: String!
+  name: String!
+  products: [Product!] @hasMany(indexName: "byUserId", references: ["sellerId"])
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+}
+
+type Order @model @auth(rules: [{ allow: owner }, { allow: public, operations: [read] }]) {
+  id: ID!
+  userId: ID!
+  user: User! @belongsTo(references: ["userId"])
+  totalAmount: Float!
+  status: String!
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+}

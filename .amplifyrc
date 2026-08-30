@@ -1,0 +1,10 @@
+{
+  "projectName": "marketplace",
+  "appId": "",
+  "envName": "dev",
+  "defaultEditor": "vscode",
+  "framework": "react",
+  "config": {
+    "ResolutionStrategy": "auto"
+  }
+}

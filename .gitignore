@@ -27,3 +27,9 @@ dist/
 build/
 .next/
 out/
+
+# Amplify outputs
+amplify_outputs.json
+.amplify/
+amplify/.amplify/
+amplify/**/dist/
