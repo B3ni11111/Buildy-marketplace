@@ -20,6 +20,6 @@
     "@aws-amplify/backend-cli": "^1.0.0"
   },
   "devDependencies": {
-    "@aws-amplify/cli": "^14.0.0"
+    "@aws-amplify/cli": "^14.5.1"
   }
 }

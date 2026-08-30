@@ -6,7 +6,9 @@ claude/
 node_modules/
 /package-lock.json
 /yarn.lock
-# But allow them in frontend and backend (needed for CI/CD)
+# But allow them in root, frontend and backend (needed for CI/CD and reproducible installs)
+!/package-lock.json
+!/yarn.lock
 !/frontend/package-lock.json
 !/backend/package-lock.json
 !/frontend/yarn.lock
