@@ -2,19 +2,12 @@
   "name": "marketplace",
   "version": "1.0.0",
   "description": "Marketplace application with React frontend and backend",
-  "type": "module",
+  "private": true,
   "scripts": {
-    "dev": "npm run dev -w frontend",
-    "build": "npm run build -w frontend && npm run build -w backend",
-    "preview": "npm run preview -w frontend",
     "amplify:sandbox": "amplify sandbox",
     "amplify:deploy": "amplify deploy",
     "amplify:generate": "amplify generate"
   },
-  "workspaces": [
-    "frontend",
-    "backend"
-  ],
   "dependencies": {
     "@aws-amplify/backend": "^1.0.0",
     "@aws-amplify/backend-cli": "^1.0.0"
